@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Arjun ❤️ Reet</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  min-height:100vh;
+  background: linear-gradient(270deg,#120318,#2a0845,#1b0033,#3a0f5c);
+  background-size:600% 600%;
+  animation:bgShift 18s ease infinite;
+  overflow-y:auto;
+  font-family:'Playfair Display',serif;
+  scroll-behavior:smooth;
+  -webkit-overflow-scrolling: touch;
+}
+@keyframes bgShift{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* Floating Hearts */
+.heart{
+  position:fixed;
+  bottom:-20px;
+  color:rgba(255,105,180,0.65);
+  animation: floatUp linear infinite;
+}
+@keyframes floatUp{
+  from{ transform:translateY(0) scale(1); opacity:1;}
+  to{ transform:translateY(-120vh) scale(1.8); opacity:0;}
+}
+
+/* Fireworks */
+.firework{
+  position:fixed;
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  animation: explode 1.6s infinite ease-out;
+}
+@keyframes explode{
+  0%{transform:scale(0); opacity:1;}
+  100%{transform:scale(18); opacity:0;}
+}
+
+/* Main Card */
+.container{
+  position:relative;
+  z-index:10;
+  max-width:900px;
+  margin:60px auto;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  border-radius:30px;
+  padding:50px;
+  box-shadow:0 0 50px rgba(255,0,150,0.4);
+  color:#fff;
+  text-align:center;
+}
+.title{
+  font-family:'Great Vibes',cursive;
+  font-size:76px;
+  color:#ffb6c1;
+}
+.subtitle{
+  margin:15px 0 35px;
+  font-size:22px;
+  color:#ffd1dc;
+  letter-spacing:2px;
+}
+h2{color:#ff9aa2;margin:30px 0 15px;}
+p{font-size:18px;line-height:1.9;color:#fbeff5;}
+.poem{margin-top:15px;font-style:italic;color:#ffdbe9;}
+.box{
+  margin-top:25px;
+  padding:25px;
+  border:1px solid rgba(255,255,255,0.25);
+  border-radius:20px;
+}
+.footer{margin-top:35px;font-size:22px;color:#ffccd5;}
+/* Typewriter Animation */
+.typewriter .tw-text{
+  display:inline-block;
+  overflow:hidden;
+  border-right:2px solid rgba(255,255,255,0.6);
+  white-space:normal;
+  animation: blink 1s infinite;
+}
+@keyframes blink{
+  0%,50%,100%{border-color:transparent;}
+  25%,75%{border-color:rgba(255,255,255,0.6);}
+}
+/* Glow Fade-in */
+.glow{
+  animation: glowFade 2.5s ease forwards;
+}
+@keyframes glowFade{
+  from{opacity:0; text-shadow:0 0 0 rgba(255,182,193,0);}
+  to{opacity:1; text-shadow:0 0 18px rgba(255,182,193,0.8);}
+}
+
+/* Handwritten ending */
+.handwrite{
+  font-family:'Great Vibes',cursive;
+  font-size:38px;
+  color:#ffb6c1;
+  animation: write 3s steps(40,end) forwards;
+  overflow:hidden;
+  white-space:nowrap;
+}
+@keyframes write{
+  from{width:0;}
+  to{width:100%;}
+}
+</style>
+</head>
+<body>
+
+<script>
+// Hearts
+for(let i=0;i<45;i++){
+  let h=document.createElement('div');
+  h.className='heart';
+  h.innerHTML='❤️';
+  h.style.left=Math.random()*100+'vw';
+  h.style.animationDuration=5+Math.random()*6+'s';
+  h.style.fontSize=14+Math.random()*28+'px';
+  document.body.appendChild(h);
+}
+// Fireworks
+for(let i=0;i<16;i++){
+  let f=document.createElement('div');
+  f.className='firework';
+  f.style.top=Math.random()*100+'vh';
+  f.style.left=Math.random()*100+'vw';
+  f.style.background=`hsl(${Math.random()*360},100%,70%)`;
+  f.style.animationDelay=Math.random()*2+'s';
+  document.body.appendChild(f);
+}
+</script>
+
+<div class="container">
+
+  <!-- Navigation -->
+  <div style="margin-bottom:30px;">
+    <a href="#home" style="margin:0 12px;color:#ffd1dc;text-decoration:none;">Home</a>
+    <a href="#journey" style="margin:0 12px;color:#ffd1dc;text-decoration:none;">Our Journey</a>
+    <a href="#memories" style="margin:0 12px;color:#ffd1dc;text-decoration:none;">Memories</a>
+    <a href="#future" style="margin:0 12px;color:#ffd1dc;text-decoration:none;">Our Future</a>
+  </div>
+
+  <div id="home">
+  <div class="title">Arjun ❤️ Reet</div>
+  <div class="subtitle">New Year • Love • Forever</div>
+
+  </div>
+
+  <div id="journey">
+  <h2>✨ New Year, Same Us ✨</h2>
+  <p>
+    As this year fades away, I don’t wish for anything new.
+    Loving you already feels like winning at life.
+    This year, next year, every year I choose <b>you</b>.
+  </p>
+  <div class="poem">“If love has a forever, it looks like us.”</div>
+
+  <div class="box">
+    <h2>🤍 4th January — 4 Years of Friendship</h2>
+    <p>Four years of laughter, secrets and trust friendship turned into destiny.</p>
+    <div class="poem">“Best friends first, soulmates forever.”</div>
+  </div>
+
+  <div class="box">
+    <h2>❤️ 10th January — Our First Anniversary</h2>
+    <p>One year of choosing each other. A lifetime still waiting.</p>
+    <div class="poem">“One year down, forever to go.”</div>
+  </div>
+
+  <h2>💫 A Letter From My Heart 💫</h2>
+  <p class="glow" style="font-size:19px;">
+    Reet, loving you has never been about grand moments alone — it’s been about the quiet magic you bring into my everyday life 💗. Somewhere between our endless talks, shared silences, and stolen smiles, my heart learned where it truly belongs. With you, love feels calm yet powerful, gentle yet unbreakable.
+    <br><br>
+    You are the comfort I didn’t know I needed, the smile that shows up without warning, and the warmth my soul recognizes instantly ✨. Even on the simplest days, your presence turns ordinary moments into memories I want to keep forever. You don’t complete my life — you make it feel beautifully whole.
+    <br><br>
+    From friendship to forever dreams, every version of us feels right 💞. If love is a journey, then you are my favorite path, my safest place, and my final destination. And no matter what the future holds, my heart will always choose you — today, tomorrow, and always 💍❤️.
+  </p>
+
+  <h2>🖤 A Poem Just For You 🖤</h2>
+  <div class="poem typewriter glow" style="font-size:19px;line-height:2;">
+    <span class="tw-text">
+    I didn’t fall for you all at once,<br>
+    I fell in moments quietly, slowly.<br>
+    In the way your name feels safe in my chest,<br>
+    In the way your presence calms every storm in me.<br><br>
+
+    You are my pause in chaos,<br>
+    my smile on ordinary days,<br>
+    the reason my heart believes in forever<br>
+    even when my mind has doubts.<br><br>
+
+    I don’t promise perfection,<br>
+    but I promise honesty, patience, and us.<br>
+    To choose you on easy days,<br>
+    and hold you closer on the hard ones.<br><br>
+
+    If love had a language,<br>
+    it would sound like your laughter.<br>
+    If forever had a face,<br>
+    it would look like you — beside me.
+    </span>
+    <br><br>
+    <div class="handwrite">— Reet ❤️</div>
+  </div>
+
+  <h2>💫 My Promise 💫</h2>
+  <p>Reet, I’ll love you louder with every year that passes.</p>
+
+  </div>
+
+  <div id="memories" class="box">
+    <h2>✨ Our First Meeting: 14th December ✨</h2>
+    <p>
+      14th December. The day that quietly changed everything.
+      At the <b>Wheelers Club Carnival</b>, in the middle of noise, lights, and people
+      my world suddenly went silent the moment I saw you.
+      My heartbeat started racing, hands felt cold, mind went completely blank.
+      I didn’t know what to say, what to do, I just knew one thing:
+      <b>something real had just begun.</b>
+    </p>
+    <div class="poem">“Sometimes you don’t fall in love you freeze, breathe, and feel it all at once.”</div>
+
+    <h2 style="margin-top:30px;">📸 Our First Photo Together</h2>
+    <p>
+      That first picture we clicked together…
+      maybe it wasn’t perfect, maybe it wasn’t aesthetic 
+      but it became priceless to me.
+      Because in that frame lives my nervous smile,
+      your presence beside me,
+      and the moment my heart decided to choose you.
+    </p>
+    <div class="poem">“Not the best picture, but the closest to my heart.”</div>
+  </div>
+    <h2>📸 Our Memories</h2>
+    <p>
+      Every picture, every moment, every late-night call
+      all proof that what we have is rare and real.
+      Even silence with you feels like a memory worth keeping.
+    </p>
+    <div class="poem">“Some moments don’t fade they become us.”</div>
+  </div>
+
+  <div id="future" class="box">
+    <h2 class="glow">💍 Will You Be Mine?</h2>
+    <p class="glow" style="font-size:19px;">
+      This isn’t just a question — it’s my heart standing in front of you ❤️.
+      Not asking for a moment, but offering a lifetime.
+      Through every laugh, every tear, every version of me,
+      I want my hand in yours, always ✨.
+    </p>
+    <div class="poem glow">“If forever had a beginning, it would start right here — with you.”</div>
+
+    <h2 style="margin-top:30px;">❤️ Will You Be Mine Forever?</h2>
+    <p class="handwrite">Arjun ❤️ Reet</p>
+
+    <div style="margin-top:25px;">
+      <button onclick="showYes()" style="padding:14px 34px;margin:10px;border-radius:40px;border:none;background:#ff4d6d;color:white;font-size:18px;cursor:pointer;box-shadow:0 0 20px rgba(255,77,109,0.7);transition:transform .3s, box-shadow .3s;" onmouseover="this.style.transform='scale(1.08)';this.style.boxShadow='0 0 35px rgba(255,77,109,0.9)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 0 20px rgba(255,77,109,0.7)'">YES ❤️</button>
+      <button onclick="showYes()" style="padding:14px 34px;margin:10px;border-radius:40px;border:1px solid #ffd1dc;background:transparent;color:#ffd1dc;font-size:18px;cursor:pointer;box-shadow:0 0 18px rgba(255,209,220,0.6);transition:transform .3s, box-shadow .3s;" onmouseover="this.style.transform='scale(1.08)';this.style.boxShadow='0 0 30px rgba(255,209,220,0.9)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 0 18px rgba(255,209,220,0.6)'">ALWAYS ♾️</button>
+    </div>
+
+    <div id="yesBox" style="display:none;margin-top:25px;animation:glowFade 2s ease forwards;" class="glow">
+      <div style="font-family:'Great Vibes',cursive;font-size:46px;color:#ffb6c1;text-shadow:0 0 25px rgba(255,182,193,0.9);">You said Yes ❤️</div>
+      <p style="margin-top:15px;font-size:20px;">And just like that, my forever found its heartbeat — in you 💞✨</p>
+    </div>
+      <p style="margin-top:15px;">And just like that, my forever found its meaning.</p>
+    </div>
+
+    <h2>💍 Our Future</h2>
+    <p>
+      I don’t know where life will take us,
+      but I know who I want beside me.
+      Every dream feels safer when I imagine you in it.
+    </p>
+    <div class="poem">“Not just a chapter you are the whole story.”</div>
+  </div>
+  </div>
+
+  </div>
+
+  <div class="box">
+    <h2 class="glow">🔒 A Secret Just For You</h2>
+    <p>Tap below to reveal something I’ve kept only for you.</p>
+    <button onclick="document.getElementById('secret').style.display='block';this.style.display='none';playMusic();" 
+    style="padding:12px 28px;border-radius:30px;border:none;background:#ff9aa2;color:#1b0033;font-size:16px;cursor:pointer;">
+      Tap to Unlock ❤️
+    </button>
+    <p id="secret" class="glow" style="display:none;margin-top:20px;font-size:18px;text-shadow:0 0 18px rgba(255,182,193,0.9);">
+      Even when the world feels uncertain, one thing has always been clear to me 💗 — you.
+      In every noise, every crowd, every chaos, my heart still finds its way back to you.
+      You are my calm in confusion, my smile on difficult days, and the feeling I never want to lose ✨.
+      <br><br>
+      Being with you feels like home — warm, safe, and endlessly beautiful 🏡❤️.
+      And no matter where life takes us next, my heart already knows where it belongs.
+      <br><br>
+      I love you, Reet 💞
+    </p>
+  </div>
+
+  <div class="footer">Happy New Year: Arjun & Reet ❤️</div>
+</div>
+
+<!-- Autoplay Romantic Song -->
+<audio id="bgm" loop playsinline>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+// Music play on user interaction (browser safe)
+const music=document.getElementById('bgm');
+music.volume=0.3;
+function playMusic(){
+  music.play().catch(()=>{});
+}
+// YES button reveal
+function showYes(){
+  document.getElementById('yesBox').style.display='block';
+  playMusic();
+}
+</script>
+</body>
+</html>
